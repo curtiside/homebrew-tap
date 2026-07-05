@@ -1,8 +1,8 @@
 class Powermate < Formula
   desc "Driver-free Griffin PowerMate USB knob for modern macOS"
   homepage "https://github.com/curtiside/powermate-macos"
-  url "https://github.com/curtiside/powermate-macos/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "b2eb263b20beacfa52e67f449c8d44f9c7494b0c2d7c222e3c3bdbeb1d058012"
+  url "https://github.com/curtiside/powermate-macos/archive/refs/tags/v0.9.1.tar.gz"
+  sha256 "c964003ae9ef3efe0fa273b21710aa7e8794472a8a372af5a9161ec517c69288"
   license "MIT"
   head "https://github.com/curtiside/powermate-macos.git", branch: "master"
 
